@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/khevine21/Site-creperie.git/static/css/main.92d2dbb1.css",
-    "main.js": "/khevine21/Site-creperie.git/static/js/main.2c56d4bf.js",
-    "index.html": "/khevine21/Site-creperie.git/index.html",
-    "main.92d2dbb1.css.map": "/khevine21/Site-creperie.git/static/css/main.92d2dbb1.css.map",
-    "main.2c56d4bf.js.map": "/khevine21/Site-creperie.git/static/js/main.2c56d4bf.js.map"
+    "main.css": "/Site-creperie/static/css/main.92d2dbb1.css",
+    "main.js": "/Site-creperie/static/js/main.2c56d4bf.js",
+    "index.html": "/Site-creperie/index.html",
+    "main.92d2dbb1.css.map": "/Site-creperie/static/css/main.92d2dbb1.css.map",
+    "main.2c56d4bf.js.map": "/Site-creperie/static/js/main.2c56d4bf.js.map"
   },
   "entrypoints": [
     "static/css/main.92d2dbb1.css",
